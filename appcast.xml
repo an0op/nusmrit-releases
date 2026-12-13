@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>nusmrit</title>
+        <item>
+            <title>0.4.5</title>
+            <pubDate>Sun, 13 Dec 2026 15:08:02 -0600</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.4.5/nusmrit-0.4.5.dmg" length="15717261" type="application/octet-stream" sparkle:edSignature="HRCu4dAGJruwTCLIubsR1RFym0JkM3N5lj9aNi1SZ3SX6L41L9ecAVic2V9jEmGDe1CXKB3HH+WQ8TE5RLQ6AQ=="/>
+        </item>
+    </channel>
+</rss>
