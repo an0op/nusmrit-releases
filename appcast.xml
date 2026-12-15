@@ -3,6 +3,30 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>0.5.1</title>
+            <pubDate>Tue, 15 Dec 2026 09:52:18 -0600</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.5.1: safety and privacy
+
+**Recording captions are searchable.** Since 0.5.0, the captions and chapters of recordings you have captioned are searchable from the history panel. If you have captions, a one-time notice explains this and lets you turn it off. You can change it any time in Settings > Privacy > Recording Text.
+
+**Turn Off and Remove Index.** This button now keeps transcript search off until you turn it back on. Before, opening the panel quietly rebuilt the index.
+
+**Safer storage.**
+- If the Keychain key is unavailable, new captions and chapters are no longer saved as plain text. They are not saved at all, and the app says so in the log.
+- A caption or chapter file that cannot be opened is never overwritten.
+- Credentials that speech recognition split across two or three caption segments are now left out of search. This is a safeguard, not a guarantee: spoken secrets can still appear in a transcript.
+
+**Updates.** Settings > General has "Receive beta updates" (off by default). Stable updates are unaffected.
+
+**Behind the scenes.** Releases now require a green build for the exact commit, verify the published file before the update feed changes, and have a signed-app smoke test.
+]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.5.1/nusmrit-0.5.1.dmg" length="15874445" type="application/octet-stream" sparkle:edSignature="lUc6iuohI1AYkPmjKtF1iJIg1uWQ69GpEQLMpWS+zpEjRQOdBu5ajdg8UdNMK6h6qPN9vk59IDTmLb4yiA8zAQ=="/>
+        </item>
+        <item>
             <title>0.5.0</title>
             <pubDate>Tue, 15 Dec 2026 00:13:42 -0600</pubDate>
             <sparkle:version>9</sparkle:version>
@@ -19,15 +43,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.4.11/nusmrit-0.4.11.dmg" length="15736717" type="application/octet-stream" sparkle:edSignature="k9U9JIDUSGuFnsom195sQj3dgbM2+fZ8OkHd8Z7sDLPVYnsyb83d2nqhwKWHVFc0oALDI6wlf3cLbARhYJ3sCw=="/>
-        </item>
-        <item>
-            <title>0.4.10</title>
-            <pubDate>Mon, 14 Dec 2026 08:43:57 -0600</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>0.4.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.4.10/nusmrit-0.4.10.dmg" length="15732621" type="application/octet-stream" sparkle:edSignature="aNoq5idkKYBRnTc0rNA1aSe/iR2UTMnDKdawM6TguB1xBcZfZxHDHNoOA8uymwtr3W0zZ7YMGbHLmA1dk/CtBA=="/>
         </item>
     </channel>
 </rss>
