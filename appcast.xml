@@ -3,6 +3,15 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>0.5.0</title>
+            <pubDate>Tue, 15 Dec 2026 00:13:42 -0600</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.5.0/nusmrit-0.5.0.dmg" length="15860109" type="application/octet-stream" sparkle:edSignature="KYilabLoNwkeZmmVqIzv+NmwhonR5do7cIyyfuO9KQS4x4NsHSFwkKc8x6BNBs0GOpUc/U/ZmhhrOrS2iVZyCw=="/>
+        </item>
+        <item>
             <title>0.4.11</title>
             <pubDate>Mon, 14 Dec 2026 10:30:43 -0600</pubDate>
             <sparkle:version>8</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.4.10/nusmrit-0.4.10.dmg" length="15732621" type="application/octet-stream" sparkle:edSignature="aNoq5idkKYBRnTc0rNA1aSe/iR2UTMnDKdawM6TguB1xBcZfZxHDHNoOA8uymwtr3W0zZ7YMGbHLmA1dk/CtBA=="/>
-        </item>
-        <item>
-            <title>0.4.9</title>
-            <pubDate>Mon, 14 Dec 2026 08:10:21 -0600</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.4.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.4.9/nusmrit-0.4.9.dmg" length="15729549" type="application/octet-stream" sparkle:edSignature="h4vJi7r9/vpJL/EN4tAcm6zdWxcS6KjAoMIfRoIgTfbrFKogwTDfJmegtxJGYx5W5q0OpIkwJy3mCnYmw/pZBQ=="/>
         </item>
     </channel>
 </rss>
