@@ -3,6 +3,31 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>0.6.3</title>
+            <pubDate>Wed, 16 Dec 2026 16:17:57 -0600</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.6.3: Library now opens inside the drawer
+
+**What changed.** The drawer has a History | Library switch by default. The launcher disc, the Show Capture Library menu item and the open-Library shortcut now open Library in the drawer instead of the separate popover. Library lists your screenshots and recordings in the drawer's own cards with the same search.
+
+**Your choice is kept.** If you turned "Library inside the drawer" off in 0.6.2, it stays off. To switch it yourself: Settings > General > Library > "Show Library inside the drawer". Turning it off brings the separate popover back straight away.
+
+**Searches and selection.** History and Library each keep their own search and, while the drawer stays open, their own selection. A selection is only restored for cards that are still on screen.
+
+**Delete.** In Library, Delete moves items to the Bin. It keeps favorites, locked items, pinboard items and screenshots pinned in the older gallery, and tells you how many were kept. In History, Delete is unchanged and permanent.
+
+**Gallery.** The gallery still keeps at most 250 screenshots: when a new capture goes over that, the oldest unpinned screenshot is removed for good. Unpinning an old screenshot makes it eligible, and unpinning itself removes nothing.
+
+**Smaller fixes.** Arrow keys keep working after switching to Library. The hover star says Pin or Unpin in Library, and the card buttons have VoiceOver labels.
+
+**Not yet verified.** VoiceOver, Reduce Motion and Reduce Transparency have not been tested live with this release, so it makes no accessibility claim beyond the labels above. macOS may ask you to grant Screen Recording again after the update.
+]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.6.3/nusmrit-0.6.3.dmg" length="16252813" type="application/octet-stream" sparkle:edSignature="SD/4QBG4FwYzIb0e4AQ94ugpoQeUaibAxIrreivPMu9kBsNO3FHR4hS453/p9q8184VzCgX/UlDTseGb0HwEAA=="/>
+        </item>
+        <item>
             <title>0.6.2</title>
             <pubDate>Wed, 16 Dec 2026 08:32:12 -0600</pubDate>
             <sparkle:version>14</sparkle:version>
@@ -71,27 +96,6 @@
 **Good to know.** Captioning stays a direct-download feature. Caption files are unchanged from 0.5.2 (the same protected format), so nothing is converted. Older versions ignore the new queue file.
 ]]></description>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.6.0/nusmrit-0.6.0.dmg" length="16014221" type="application/octet-stream" sparkle:edSignature="pFqu495cf5VfRXAvT5WFNUnu21bJZEAxjUy+GYQSOZ2gP6PfNdiuyXUj9TodhAAMMnnzmJaaBbx3JrRz9uc9CA=="/>
-        </item>
-        <item>
-            <title>0.5.2</title>
-            <pubDate>Tue, 15 Dec 2026 13:02:32 -0600</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.5.2: stronger protection for recording captions
-
-**Captions and chapters are bound to their recording.** Caption and chapter files saved by 0.5.2 use a stronger format that also ties each file to its recording. If such a file is changed, cut short, or copied onto another recording, it is refused instead of being shown. Files written by 0.5.0 and 0.5.1 still open, and are upgraded the next time they are saved; until then they do not have this protection, and a caption file that is replaced by an older-format or unencrypted one is still accepted.
-
-**If your encryption key goes missing.** If your Mac's Keychain key is lost or replaced, caption files that can't be opened are never overwritten automatically. Settings > Privacy > Recording Text now tells you how many there are and offers "Discard Unreadable Captions...", with a confirmation. It deletes only those caption and chapter files, never your recordings, and you can generate captions again.
-
-**Faster loading of very large histories.** A slowdown that grew rapidly with history size when the app starts has been removed. You are unlikely to have noticed it with a normal history.
-
-**Good to know before downgrading.** 0.5.0 and 0.5.1 can't read the new caption format. If you ever go back to an older version, copy `~/Library/Application Support/Clipwell/captions` somewhere safe first.
-
-**Behind the scenes.** Each release now checks the update feed entry (version, size, signature, download address, beta or stable channel) before anything is published.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.5.2/nusmrit-0.5.2.dmg" length="15884173" type="application/octet-stream" sparkle:edSignature="vLAFYDmFAIrd5Q3PO9RKUSRpcI4DrtsTLDzH1NgNnOqp8b74UOzRi8eqOZK8YEFXIuknHqOT/IPOcq9JuNkcCw=="/>
         </item>
     </channel>
 </rss>
