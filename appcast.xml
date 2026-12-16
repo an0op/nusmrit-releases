@@ -3,6 +3,25 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>0.6.2</title>
+            <pubDate>Wed, 16 Dec 2026 08:32:12 -0600</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.6.2: Library inside the drawer (experimental)
+
+**Library is now a mode of the drawer.** Turn on Settings > General > Experimental > "Library inside the drawer". The drawer then has a History | Library switch. Library lists your screenshots and recordings in the drawer's own cards with the same search. The launcher disc, the menu-bar Library item and the open-Library shortcut then open Library in the drawer instead of the separate popover. It is off by default, and turning it off brings the popover back straight away.
+
+**Actions.** In Library you can pin or unpin, add tags, open in the editor, and Move to Bin, one item or a selection. Move to Bin keeps favorites, locked items, pinboard items and screenshots pinned in the older gallery, and tells you how many were kept. History's own Delete is unchanged and stays permanent.
+
+**Collections.** Save a search and its filters as a collection. A collection stores only the search text and filters, never the items themselves, and refuses names or searches that look like a secret.
+
+**Good to know.** The gallery still keeps at most 250 screenshots: when a new capture goes over that, the oldest unpinned screenshot is removed for good, and unpinning an old screenshot in Library makes it eligible (unpinning itself removes nothing). If the screenshot list file can't be read, nusmrit leaves it untouched and Library holds back screenshot changes until it is restored. Library does not list secrets or items from apps you ignore.
+]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.6.2/nusmrit-0.6.2.dmg" length="16233357" type="application/octet-stream" sparkle:edSignature="BN1P2YAHQXM3TG4Y7qd/GOpROt7ApSM9u6dZYdJ/ImXdPSC7XjkT1OAbGMaIdzhHC+U4gfyMEYYS40C537+jAg=="/>
+        </item>
+        <item>
             <title>0.6.1</title>
             <pubDate>Tue, 15 Dec 2026 23:47:31 -0600</pubDate>
             <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
@@ -73,30 +92,6 @@
 **Behind the scenes.** Each release now checks the update feed entry (version, size, signature, download address, beta or stable channel) before anything is published.
 ]]></description>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.5.2/nusmrit-0.5.2.dmg" length="15884173" type="application/octet-stream" sparkle:edSignature="vLAFYDmFAIrd5Q3PO9RKUSRpcI4DrtsTLDzH1NgNnOqp8b74UOzRi8eqOZK8YEFXIuknHqOT/IPOcq9JuNkcCw=="/>
-        </item>
-        <item>
-            <title>0.5.1</title>
-            <pubDate>Tue, 15 Dec 2026 09:52:18 -0600</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.5.1: safety and privacy
-
-**Recording captions are searchable.** Since 0.5.0, the captions and chapters of recordings you have captioned are searchable from the history panel. If you have captions, a one-time notice explains this and lets you turn it off. You can change it any time in Settings > Privacy > Recording Text.
-
-**Turn Off and Remove Index.** This button now keeps transcript search off until you turn it back on. Before, opening the panel quietly rebuilt the index.
-
-**Safer storage.**
-- If the Keychain key is unavailable, new captions and chapters are no longer saved as plain text. They are not saved at all, and the app says so in the log.
-- A caption or chapter file that cannot be opened is never overwritten.
-- Credentials that speech recognition split across two or three caption segments are now left out of search. This is a safeguard, not a guarantee: spoken secrets can still appear in a transcript.
-
-**Updates.** Settings > General has "Receive beta updates" (off by default). Stable updates are unaffected.
-
-**Behind the scenes.** Releases now require a green build for the exact commit, verify the published file before the update feed changes, and have a signed-app smoke test.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.5.1/nusmrit-0.5.1.dmg" length="15874445" type="application/octet-stream" sparkle:edSignature="lUc6iuohI1AYkPmjKtF1iJIg1uWQ69GpEQLMpWS+zpEjRQOdBu5ajdg8UdNMK6h6qPN9vk59IDTmLb4yiA8zAQ=="/>
         </item>
     </channel>
 </rss>
