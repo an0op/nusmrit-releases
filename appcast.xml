@@ -3,6 +3,27 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>0.8.0</title>
+            <pubDate>Wed, 16 Dec 2026 22:37:27 -0600</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.8.0: a new mark and the first piece of a common control language
+
+**A new logo.** nusmrit's icon is now a rounded lowercase "n" with a fainter echo of itself offset behind it, a nod to history, on a light frosted-glass tile. It replaces the glowing glass infinity loop. The menu-bar icon and the empty-state glyph use the same mark as a template image, so macOS tints them for light and dark menu bars. The new artwork also replaces the app icon macOS shows for nusmrit.
+
+**Appearance setting (Settings, Appearance, Surfaces).** The Automatic / Light / Dark control is the first use of a new shared pick-one control. It looks like a segmented control with a sliding selection tile, supports the arrow keys, Home and End, and uses a native segmented picker as its accessibility representation. It writes the same setting as before, so nothing you have chosen changes. This is groundwork: the rest of the menus move to the same control in later releases, in stages.
+
+**Under the hood.** A shared colour palette with light, dark and Increase Contrast values, and a rule for when a choice becomes a rail or a popup. The text colours were checked against WCAG 4.5:1 contrast on the opaque panel in code, not by eye.
+
+No capability was removed or moved in this release.
+
+**Not verified.** The new icon has been rendered and looked at, but not tried in every context (Dock magnification, Launchpad, the DMG window, Notification Center). VoiceOver reading of the new Appearance control, Tab order with Full Keyboard Access on, and Increase Contrast and Reduce Motion on this control have not been tested live. The frosted panel tint used by later menu stages is provisional: its text contrast over an extreme wallpaper has not been measured, so this release does not use it yet. This release makes no accessibility claim beyond what is described above.
+]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.8.0/nusmrit-0.8.0.dmg" length="15782285" type="application/octet-stream" sparkle:edSignature="ef9DTFyq0lO/n4Prrzix632XdmSim3GUH+eXYslIJNFEmkDgc2N76o+rFLuT1SICKXBtLfExTEe5CJpJ4aj2CA=="/>
+        </item>
+        <item>
             <title>0.7.0</title>
             <pubDate>Wed, 16 Dec 2026 21:16:55 -0600</pubDate>
             <sparkle:version>17</sparkle:version>
@@ -51,31 +72,6 @@
 **Not verified.** VoiceOver, Reduce Motion and Reduce Transparency have not been tested live with this release, and the hover buttons were checked in code and tests, not in captured frames (a synthetic mouse hover would not raise the hover state in the test panel). VoiceOver cannot yet reach Pin and Move to Bin without hovering; that is planned for a follow-up. This release makes no accessibility claim beyond the labels above.
 ]]></description>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.6.4/nusmrit-0.6.4.dmg" length="16268685" type="application/octet-stream" sparkle:edSignature="prRTCOTsEgxFi81gqynjs7xE4q295wzH2chBOLCadqV3iZPRUfcgJ74qXOyu6jM5sU41YdtlMtzBQa3gNF+EDg=="/>
-        </item>
-        <item>
-            <title>0.6.3</title>
-            <pubDate>Wed, 16 Dec 2026 16:17:57 -0600</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.6.3: Library now opens inside the drawer
-
-**What changed.** The drawer has a History | Library switch by default. The launcher disc, the Show Capture Library menu item and the open-Library shortcut now open Library in the drawer instead of the separate popover. Library lists your screenshots and recordings in the drawer's own cards with the same search.
-
-**Your choice is kept.** If you turned "Library inside the drawer" off in 0.6.2, it stays off. To switch it yourself: Settings > General > Library > "Show Library inside the drawer". Turning it off brings the separate popover back straight away.
-
-**Searches and selection.** History and Library each keep their own search and, while the drawer stays open, their own selection. A selection is only restored for cards that are still on screen.
-
-**Delete.** In Library, Delete moves items to the Bin. It keeps favorites, locked items, pinboard items and screenshots pinned in the older gallery, and tells you how many were kept. In History, Delete is unchanged and permanent.
-
-**Gallery.** The gallery still keeps at most 250 screenshots: when a new capture goes over that, the oldest unpinned screenshot is removed for good. Unpinning an old screenshot makes it eligible, and unpinning itself removes nothing.
-
-**Smaller fixes.** Arrow keys keep working after switching to Library. The hover star says Pin or Unpin in Library, and the card buttons have VoiceOver labels.
-
-**Not yet verified.** VoiceOver, Reduce Motion and Reduce Transparency have not been tested live with this release, so it makes no accessibility claim beyond the labels above. macOS may ask you to grant Screen Recording again after the update.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.6.3/nusmrit-0.6.3.dmg" length="16252813" type="application/octet-stream" sparkle:edSignature="SD/4QBG4FwYzIb0e4AQ94ugpoQeUaibAxIrreivPMu9kBsNO3FHR4hS453/p9q8184VzCgX/UlDTseGb0HwEAA=="/>
         </item>
         <item>
             <title>0.6.0</title>
