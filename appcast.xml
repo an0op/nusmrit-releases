@@ -3,6 +3,35 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>0.7.0</title>
+            <pubDate>Wed, 16 Dec 2026 21:16:55 -0600</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.7.0: Library Timeline and a quieter drawer
+
+**Library Timeline (off by default).** A new way to browse Library by day, inspired by the timeline in Windows Recall but built only from what nusmrit has already saved. Nothing new is captured, indexed or stored: no continuous screenshots. To try it, run `defaults write local.paste.nusmrit libraryTimelineEnabled -bool true` and relaunch; Library then shows a Timeline toggle beside the pin toggle. Your choice of Cards or Timeline is remembered.
+
+- In the centre panel: a day scrubber (one tick per day that has items, oldest left, newest right, with month markers and a "jump to day" menu), a large viewer for the selected item with older/newer buttons and a date stamp, and a filmstrip of that day. Pin, Share and Move to Bin work from the viewer exactly as on a card, and are disabled while several items are selected.
+- In the side drawer: the same cards under sticky day headers ("Today", "Yesterday", "Mon, Dec 14") with item counts.
+- Order is strictly newest first. Pinned items do not float to the top in Timeline.
+- Keys (only while the search field is empty): Left/Right older/newer item, Option+Left/Right older/newer day, Home/End newest/oldest. Space and Return behave as before.
+- Secrets are never shown in the viewer or filmstrip, recordings show their poster and never autoplay (Space opens the preview), and the viewer lives inside the same panel, so "show during screen sharing" off still hides it. The top and bottom strips keep Cards.
+
+**A quieter drawer.** Nothing was removed; the drawer just stops saying the same thing twice.
+- A card whose title was only "Image" or "Text" now shows when it was copied ("2 min ago"), and a Library screenshot's dated heading replaces its relative-time line. VoiceOver still hears "Image, 2 minutes ago". Recordings, links, files and Suggested / By meaning cards keep two lines.
+- The "12 items" row is gone (VoiceOver hears the count on the search field).
+- In the narrow side drawer, History's type dropdown and app/tag button are one "Filter" menu with Type, App and Tag sections, and Clean sits on the same row, still asking for a second click.
+- Plain text cards no longer show "N characters".
+
+**Known, not yet understood.** In automated frames of the centre panel, the row of controls under the search field measured differently after Timeline had been shown in the same panel. Whether that is a visible defect has not been confirmed by eye. With Timeline left off you will not see it. At 50,000 screenshots over about 2,000 days, a full Timeline rebuild at the centre takes roughly 0.75 s (about 90 ms in the side drawer); stepping through items at that size was not measured.
+
+**Not verified.** VoiceOver, Reduce Transparency and Reduce Motion have not been tested live, nor Timeline in light themes, nor the viewer during a real screen share. Timeline with tens of thousands of items has been tested in the model, not through the view. The viewer drops decoded images of items that leave the list, but "show during screen sharing" off is a window setting, and its effect on every screen-sharing app has not been checked, so nusmrit does not promise that Timeline is excluded from capture. Moving the count from a visible row to the search field's VoiceOver hint is not equivalent for people who turn hints off. "Today" and "Yesterday" are English only. This release makes no accessibility claim beyond the labels described above.
+]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.7.0/nusmrit-0.7.0.dmg" length="16489869" type="application/octet-stream" sparkle:edSignature="IPSB8esaTaJLRKOM5QSoiyHCVMuisHshRlP00s30FXJu57JcHaryt/U4gFzPfiPAL0fCYj/o+k5T+8ViQyvWBA=="/>
+        </item>
+        <item>
             <title>0.6.4</title>
             <pubDate>Wed, 16 Dec 2026 19:04:51 -0600</pubDate>
             <sparkle:version>16</sparkle:version>
@@ -47,25 +76,6 @@
 **Not yet verified.** VoiceOver, Reduce Motion and Reduce Transparency have not been tested live with this release, so it makes no accessibility claim beyond the labels above. macOS may ask you to grant Screen Recording again after the update.
 ]]></description>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.6.3/nusmrit-0.6.3.dmg" length="16252813" type="application/octet-stream" sparkle:edSignature="SD/4QBG4FwYzIb0e4AQ94ugpoQeUaibAxIrreivPMu9kBsNO3FHR4hS453/p9q8184VzCgX/UlDTseGb0HwEAA=="/>
-        </item>
-        <item>
-            <title>0.6.2</title>
-            <pubDate>Wed, 16 Dec 2026 08:32:12 -0600</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.6.2: Library inside the drawer (experimental)
-
-**Library is now a mode of the drawer.** Turn on Settings > General > Experimental > "Library inside the drawer". The drawer then has a History | Library switch. Library lists your screenshots and recordings in the drawer's own cards with the same search. The launcher disc, the menu-bar Library item and the open-Library shortcut then open Library in the drawer instead of the separate popover. It is off by default, and turning it off brings the popover back straight away.
-
-**Actions.** In Library you can pin or unpin, add tags, open in the editor, and Move to Bin, one item or a selection. Move to Bin keeps favorites, locked items, pinboard items and screenshots pinned in the older gallery, and tells you how many were kept. History's own Delete is unchanged and stays permanent.
-
-**Collections.** Save a search and its filters as a collection. A collection stores only the search text and filters, never the items themselves, and refuses names or searches that look like a secret.
-
-**Good to know.** The gallery still keeps at most 250 screenshots: when a new capture goes over that, the oldest unpinned screenshot is removed for good, and unpinning an old screenshot in Library makes it eligible (unpinning itself removes nothing). If the screenshot list file can't be read, nusmrit leaves it untouched and Library holds back screenshot changes until it is restored. Library does not list secrets or items from apps you ignore.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.6.2/nusmrit-0.6.2.dmg" length="16233357" type="application/octet-stream" sparkle:edSignature="BN1P2YAHQXM3TG4Y7qd/GOpROt7ApSM9u6dZYdJ/ImXdPSC7XjkT1OAbGMaIdzhHC+U4gfyMEYYS40C537+jAg=="/>
         </item>
         <item>
             <title>0.6.0</title>
