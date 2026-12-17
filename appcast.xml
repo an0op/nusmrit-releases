@@ -3,6 +3,35 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>0.9.0</title>
+            <pubDate>Thu, 17 Dec 2026 00:36:19 -0600</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.9.0: the new Launcher
+
+**One launcher, one layout.** The menu-bar launcher no longer switches between a compact and a tall version. The two discs stay: Capture on the left, Library on the right. Under them the rows are always there, and the panel grows and shrinks to fit them instead of jumping between two sizes.
+
+- **Header.** The new "n" mark and name on the left, one Settings gear on the right. The gear replaces the "..." button and the Preferences link.
+- **Mode.** One popup. It replaces both the mode chip at the top and the row of five mode buttons.
+- **Capture options.** One row that opens in place: Delay, Copy to Clipboard, Show Cursor, and Preview in Editor (area captures only). While it is closed, the row shows only what differs from the defaults, for example "5 s delay, No clipboard".
+- **Record Screen.** One row-wide action, shown only when recording can start, as before. While recording it shows the elapsed time and stops the recording.
+- **Presets.** One menu: run a preset, save the current settings to a slot, rename, clear. Each entry names its slot ("Slot 1", "Slot 2"), so two presets with the same name can no longer be mixed up. Rename opens a field under the row, ready to type.
+- **History.** A new row with the item count. It always opens History and brings it to the front; it never closes it.
+- **Open Editor.** Shown only when the Library holds a capture, with the Reopen Last shortcut on the row.
+
+The shortcut pills that sat under the two discs are gone; the shortcuts are still read out by VoiceOver and shown in tooltips. No capture, recording, preset or History capability was removed. Capture behaviour is unchanged: the same settings and the same actions sit behind the new rows.
+
+**Keyboard.** Left and Right move between the discs. Up and Down move through the gear, the discs and the rows. The Mode popup, the Delay control and the switches are standard controls, reached with Tab when Full Keyboard Access is on.
+
+**Not verified.** Ahead of release, the new launcher was checked by automated tests (row layout, focus order, preset identity, routing, accessibility wording), by a live test of the real panel resizing and staying anchored under the menu-bar icon on synthetic data, and by an independent code review. It was NOT exercised live by hand or by an automated clicker: running and renaming presets, Escape and click-away while renaming, keyboard focus with Full Keyboard Access on, VoiceOver reading of the rows, History opening in each library mode and in the App Store build, and a real capture and a real recording started from the new rows. Increase Contrast, Reduce Motion and Reduce Transparency have not been checked by eye on the launcher. Please report anything that behaves oddly.
+
+Everything else in nusmrit is unchanged.
+]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.9.0/nusmrit-0.9.0.dmg" length="15775117" type="application/octet-stream" sparkle:edSignature="NpZX72FoSvooqSasv6kzPburpP0siootUaBQ6cNcsJvyDIR4XJBq4/6lSvErB9N2yXRt/prY4axsW7zBBa8yDw=="/>
+        </item>
+        <item>
             <title>0.8.0</title>
             <pubDate>Wed, 16 Dec 2026 22:37:27 -0600</pubDate>
             <sparkle:version>18</sparkle:version>
@@ -51,27 +80,6 @@ No capability was removed or moved in this release.
 **Not verified.** VoiceOver, Reduce Transparency and Reduce Motion have not been tested live, nor Timeline in light themes, nor the viewer during a real screen share. Timeline with tens of thousands of items has been tested in the model, not through the view. The viewer drops decoded images of items that leave the list, but "show during screen sharing" off is a window setting, and its effect on every screen-sharing app has not been checked, so nusmrit does not promise that Timeline is excluded from capture. Moving the count from a visible row to the search field's VoiceOver hint is not equivalent for people who turn hints off. "Today" and "Yesterday" are English only. This release makes no accessibility claim beyond the labels described above.
 ]]></description>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.7.0/nusmrit-0.7.0.dmg" length="16489869" type="application/octet-stream" sparkle:edSignature="IPSB8esaTaJLRKOM5QSoiyHCVMuisHshRlP00s30FXJu57JcHaryt/U4gFzPfiPAL0fCYj/o+k5T+8ViQyvWBA=="/>
-        </item>
-        <item>
-            <title>0.6.4</title>
-            <pubDate>Wed, 16 Dec 2026 19:04:51 -0600</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.6.4: clearer Library cards
-
-**Pinned screenshots are easier to spot.** In Library, a pinned item now shows a small round star badge at the bottom-left of its card, readable in every card theme and in the narrow side drawer. It is only an indicator: hover the card to pin or unpin.
-
-**Move to Bin looks different from Delete.** In Library the card's hover button is an outlined trash and says "Move to Bin (kept 7 days)": a binned item stays restorable for at least 7 days, unless you empty the Bin or erase everything yourself. In History it is a filled red trash that says "Delete permanently", and the History right-click menu now says "Delete Permanently". Behaviour is unchanged: Library still keeps favorites, locked items, pinboard items and gallery-pinned screenshots, and History's Delete is still permanent.
-
-**Screenshots say when they were taken.** Instead of the generic "Image", an untitled Library screenshot now reads "Today, 9:41 AM", "Yesterday, 4:05 PM" or "Dec 14, 9:41 AM" (with the year for earlier years), in your 12 or 24 hour clock. This is only a label: it is not saved, searched, exported or copied, and a `title:` search still matches stored titles only.
-
-**An unreadable screenshot list is explained.** If nusmrit can't read its screenshot list, Library now shows a standing note that it can't move, pin or unpin images right now while other item types still work, instead of only explaining when you try an action.
-
-**Not verified.** VoiceOver, Reduce Motion and Reduce Transparency have not been tested live with this release, and the hover buttons were checked in code and tests, not in captured frames (a synthetic mouse hover would not raise the hover state in the test panel). VoiceOver cannot yet reach Pin and Move to Bin without hovering; that is planned for a follow-up. This release makes no accessibility claim beyond the labels above.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.6.4/nusmrit-0.6.4.dmg" length="16268685" type="application/octet-stream" sparkle:edSignature="prRTCOTsEgxFi81gqynjs7xE4q295wzH2chBOLCadqV3iZPRUfcgJ74qXOyu6jM5sU41YdtlMtzBQa3gNF+EDg=="/>
         </item>
         <item>
             <title>0.6.0</title>
