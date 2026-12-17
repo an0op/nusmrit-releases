@@ -3,6 +3,27 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>0.6.4</title>
+            <pubDate>Wed, 16 Dec 2026 19:04:51 -0600</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.6.4: clearer Library cards
+
+**Pinned screenshots are easier to spot.** In Library, a pinned item now shows a small round star badge at the bottom-left of its card, readable in every card theme and in the narrow side drawer. It is only an indicator: hover the card to pin or unpin.
+
+**Move to Bin looks different from Delete.** In Library the card's hover button is an outlined trash and says "Move to Bin (kept 7 days)": a binned item stays restorable for at least 7 days, unless you empty the Bin or erase everything yourself. In History it is a filled red trash that says "Delete permanently", and the History right-click menu now says "Delete Permanently". Behaviour is unchanged: Library still keeps favorites, locked items, pinboard items and gallery-pinned screenshots, and History's Delete is still permanent.
+
+**Screenshots say when they were taken.** Instead of the generic "Image", an untitled Library screenshot now reads "Today, 9:41 AM", "Yesterday, 4:05 PM" or "Dec 14, 9:41 AM" (with the year for earlier years), in your 12 or 24 hour clock. This is only a label: it is not saved, searched, exported or copied, and a `title:` search still matches stored titles only.
+
+**An unreadable screenshot list is explained.** If nusmrit can't read its screenshot list, Library now shows a standing note that it can't move, pin or unpin images right now while other item types still work, instead of only explaining when you try an action.
+
+**Not verified.** VoiceOver, Reduce Motion and Reduce Transparency have not been tested live with this release, and the hover buttons were checked in code and tests, not in captured frames (a synthetic mouse hover would not raise the hover state in the test panel). VoiceOver cannot yet reach Pin and Move to Bin without hovering; that is planned for a follow-up. This release makes no accessibility claim beyond the labels above.
+]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.6.4/nusmrit-0.6.4.dmg" length="16268685" type="application/octet-stream" sparkle:edSignature="prRTCOTsEgxFi81gqynjs7xE4q295wzH2chBOLCadqV3iZPRUfcgJ74qXOyu6jM5sU41YdtlMtzBQa3gNF+EDg=="/>
+        </item>
+        <item>
             <title>0.6.3</title>
             <pubDate>Wed, 16 Dec 2026 16:17:57 -0600</pubDate>
             <sparkle:version>15</sparkle:version>
@@ -45,32 +66,6 @@
 **Good to know.** The gallery still keeps at most 250 screenshots: when a new capture goes over that, the oldest unpinned screenshot is removed for good, and unpinning an old screenshot in Library makes it eligible (unpinning itself removes nothing). If the screenshot list file can't be read, nusmrit leaves it untouched and Library holds back screenshot changes until it is restored. Library does not list secrets or items from apps you ignore.
 ]]></description>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.6.2/nusmrit-0.6.2.dmg" length="16233357" type="application/octet-stream" sparkle:edSignature="BN1P2YAHQXM3TG4Y7qd/GOpROt7ApSM9u6dZYdJ/ImXdPSC7XjkT1OAbGMaIdzhHC+U4gfyMEYYS40C537+jAg=="/>
-        </item>
-        <item>
-            <title>0.6.1</title>
-            <pubDate>Tue, 15 Dec 2026 23:47:31 -0600</pubDate>
-            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.6.1: Recall 0.6 for everyone
-
-0.6.1 is the same code as the 0.6.0 beta, now offered to all users. If you took the beta, this simply moves you to the stable line.
-
-**Caption several recordings, or all of them.** Select recordings and choose "Generate Captions...", or use "Caption All..." to queue every recording you have. You see how many will run, and which will be skipped and why, before anything starts. One recording is captioned at a time, in the order queued, up to 500 at once; run it again for the rest. A small status row shows progress and lets you pause, resume, cancel or retry failures. Failures are never retried on their own.
-
-**Captioning waits for a good moment.** Queued work pauses on battery power, in Low Power Mode, when the Mac is running hot, or when free disk space is low, and carries on by itself. If you asked for captions while on battery, that request is respected for the session. If the queue is interrupted by a quit or a crash, it picks up again at the next launch without repeating finished work.
-
-**See how much is searchable.** Settings > Privacy > Recording Text now accounts for every recording that can be searched: how many are searchable, waiting, failed, have no usable captions, or are not captioned yet.
-
-**Step through every match in a recording.** When a search matches several places in one recording, the preview shows "Match 2 of 7" with Previous and Next buttons (also Command-G and Shift-Command-G). Each step jumps the video to that passage without starting playback. VoiceOver announces the position and time.
-
-**Privacy.** Captions are only made for recordings that are in your history, not in the Bin, not from an ignored app and not marked as secrets, and that is checked again just before a caption is saved. Moving a recording to the Bin, deleting it, ignoring its app, or turning off "Search inside recordings" stops its captioning immediately, and turning the setting off stays off after a restart, even if the Keychain is locked at launch. The queue itself is saved encrypted and holds only identifiers and states, never titles or text. If your Keychain is locked, captioning waits and continues when it unlocks; it never replaces or discards anything on its own.
-
-**Good to know.** Captioning stays a direct-download feature. Caption files are unchanged from 0.5.2 (the same protected format), so nothing is converted. Older versions ignore the new queue file.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.6.1/nusmrit-0.6.1.dmg" length="16011661" type="application/octet-stream" sparkle:edSignature="Oth2QQeBHt1cb/c+M8L9VrQM0O44qlzy09ew3oapS+D4UD4BVLGzQT44BNcr1m5K71Zax1+pk0mw+IVm0Fz9AQ=="/>
         </item>
         <item>
             <title>0.6.0</title>
