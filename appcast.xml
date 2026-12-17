@@ -3,6 +3,39 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>1.0.0</title>
+            <pubDate>Thu, 17 Dec 2026 01:43:28 -0600</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## nusmrit 1.0.0: one Settings window, tidier launcher motion
+
+**Settings is now five panes, and every setting lives in one place.** General, Capture, Privacy, Intelligence (not in the App Store build) and Shortcuts. Nothing was removed and no setting was reset: every control keeps its binding and its stored value, so your preferences carry over as they are.
+
+Where things moved:
+
+- **Appearance is now a section of General.** The separate Appearance pane is gone. It keeps one live preview with the same theme, source colour, surface and density controls.
+- **Capture is one page** instead of a pane with its own six tabs. It runs in the order you use it: Screenshots (save options, after capture, window background), Save location, Editor, Advanced (text recognition, scrolling capture, automation, experimental tools).
+- **The Capture Hotkeys tab moved to Shortcuts.** Clipboard shortcuts and capture shortcuts are now listed together, under their own headings. They are still two separate sets: "Reset Clipboard Shortcuts…" resets only the clipboard ones, and "Reset Capture Shortcuts" resets only the capture ones, as before.
+- **Paste access moved from General to Privacy**, under Permissions. It explains what works without it and what needs it, as before.
+- **History retention, Smart Clean, the Bin and erasing history moved from General to Privacy.** The two destructive actions, Empty Bin… and Erase History…, now sit together in a final "Delete data" section. They ask for confirmation exactly as they did. The Erase History dialog now also says that the Bin is emptied too, which it always did.
+- The Settings window can now be resized (it still opens at a comfortable size and will not go below 720 by 520 points).
+- Opening a Settings deep link, for example from a permission prompt, now takes you to the right pane, and when you ask for a section it scrolls to it.
+
+**Launcher.** Collapsing "Capture options" now uses the collapse animation. Before, the panel reused the expand animation in both directions, so a collapse could look slightly different from its mirror image. A capture started from the Capture disc still waits the same 160 ms, and the same shortcut and gesture behave the same way. A delayed capture that is cancelled, or whose launcher has gone away, no longer fires. The haptic on the Capture disc is now requested immediately instead of at the system's discretion.
+
+**Under the hood.** A shared motion definition now drives the sliding selection in segmented controls, and Reduce Motion still switches movement off there.
+
+**Not verified.** Before release the work was checked by 2,479 automated tests in the direct build and 2,167 in the App Store build with no compiler warnings, by tests that read the Settings and launcher source to pin where each control lives, by tests of the hot-key suspend guard, the launcher activation delay and the Settings routing, and by rendering every Settings pane in a real window at two sizes in light and dark appearance, plus the expanded launcher, using synthetic data. Those renders were checked by reading their text and positions with OCR (for example that the five panes are listed, that "Delete data" is the last section in Privacy, and that each deep link lands its heading at the top), not judged by eye for polish. It was NOT exercised by hand on a real library: every control was not clicked through, nothing was changed and read back across a relaunch, and no real capture or recording was made from the new layout. VoiceOver, Full Keyboard Access, Increase Contrast, Reduce Motion and Reduce Transparency were not checked on the new Settings window. The launcher animation change was reasoned from the code and tested for which animation is chosen. Its on-screen smoothness was not measured against the previous release. A very fast repeat of expand and collapse was not recorded. Settings search was deliberately left out of this release.
+
+If a setting seems to have moved to somewhere surprising, or a shortcut or permission row behaves differently, please report it.
+
+Everything else in nusmrit is unchanged.
+]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.0.0/nusmrit-1.0.0.dmg" length="15792013" type="application/octet-stream" sparkle:edSignature="blE/01WpXa2GD6+3ck3uX7LfjFlZZF8pFRJAoQbBpCjZPgOibZ20Dv1PinX6D2qRf85BgYDiTvEiujXHD/RcAg=="/>
+        </item>
+        <item>
             <title>0.9.0</title>
             <pubDate>Thu, 17 Dec 2026 00:36:19 -0600</pubDate>
             <sparkle:version>19</sparkle:version>
@@ -51,35 +84,6 @@ No capability was removed or moved in this release.
 **Not verified.** The new icon has been rendered and looked at, but not tried in every context (Dock magnification, Launchpad, the DMG window, Notification Center). VoiceOver reading of the new Appearance control, Tab order with Full Keyboard Access on, and Increase Contrast and Reduce Motion on this control have not been tested live. The frosted panel tint used by later menu stages is provisional: its text contrast over an extreme wallpaper has not been measured, so this release does not use it yet. This release makes no accessibility claim beyond what is described above.
 ]]></description>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.8.0/nusmrit-0.8.0.dmg" length="15782285" type="application/octet-stream" sparkle:edSignature="ef9DTFyq0lO/n4Prrzix632XdmSim3GUH+eXYslIJNFEmkDgc2N76o+rFLuT1SICKXBtLfExTEe5CJpJ4aj2CA=="/>
-        </item>
-        <item>
-            <title>0.7.0</title>
-            <pubDate>Wed, 16 Dec 2026 21:16:55 -0600</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.7.0: Library Timeline and a quieter drawer
-
-**Library Timeline (off by default).** A new way to browse Library by day, inspired by the timeline in Windows Recall but built only from what nusmrit has already saved. Nothing new is captured, indexed or stored: no continuous screenshots. To try it, run `defaults write local.paste.nusmrit libraryTimelineEnabled -bool true` and relaunch; Library then shows a Timeline toggle beside the pin toggle. Your choice of Cards or Timeline is remembered.
-
-- In the centre panel: a day scrubber (one tick per day that has items, oldest left, newest right, with month markers and a "jump to day" menu), a large viewer for the selected item with older/newer buttons and a date stamp, and a filmstrip of that day. Pin, Share and Move to Bin work from the viewer exactly as on a card, and are disabled while several items are selected.
-- In the side drawer: the same cards under sticky day headers ("Today", "Yesterday", "Mon, Dec 14") with item counts.
-- Order is strictly newest first. Pinned items do not float to the top in Timeline.
-- Keys (only while the search field is empty): Left/Right older/newer item, Option+Left/Right older/newer day, Home/End newest/oldest. Space and Return behave as before.
-- Secrets are never shown in the viewer or filmstrip, recordings show their poster and never autoplay (Space opens the preview), and the viewer lives inside the same panel, so "show during screen sharing" off still hides it. The top and bottom strips keep Cards.
-
-**A quieter drawer.** Nothing was removed; the drawer just stops saying the same thing twice.
-- A card whose title was only "Image" or "Text" now shows when it was copied ("2 min ago"), and a Library screenshot's dated heading replaces its relative-time line. VoiceOver still hears "Image, 2 minutes ago". Recordings, links, files and Suggested / By meaning cards keep two lines.
-- The "12 items" row is gone (VoiceOver hears the count on the search field).
-- In the narrow side drawer, History's type dropdown and app/tag button are one "Filter" menu with Type, App and Tag sections, and Clean sits on the same row, still asking for a second click.
-- Plain text cards no longer show "N characters".
-
-**Known, not yet understood.** In automated frames of the centre panel, the row of controls under the search field measured differently after Timeline had been shown in the same panel. Whether that is a visible defect has not been confirmed by eye. With Timeline left off you will not see it. At 50,000 screenshots over about 2,000 days, a full Timeline rebuild at the centre takes roughly 0.75 s (about 90 ms in the side drawer); stepping through items at that size was not measured.
-
-**Not verified.** VoiceOver, Reduce Transparency and Reduce Motion have not been tested live, nor Timeline in light themes, nor the viewer during a real screen share. Timeline with tens of thousands of items has been tested in the model, not through the view. The viewer drops decoded images of items that leave the list, but "show during screen sharing" off is a window setting, and its effect on every screen-sharing app has not been checked, so nusmrit does not promise that Timeline is excluded from capture. Moving the count from a visible row to the search field's VoiceOver hint is not equivalent for people who turn hints off. "Today" and "Yesterday" are English only. This release makes no accessibility claim beyond the labels described above.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.7.0/nusmrit-0.7.0.dmg" length="16489869" type="application/octet-stream" sparkle:edSignature="IPSB8esaTaJLRKOM5QSoiyHCVMuisHshRlP00s30FXJu57JcHaryt/U4gFzPfiPAL0fCYj/o+k5T+8ViQyvWBA=="/>
         </item>
         <item>
             <title>0.6.0</title>
