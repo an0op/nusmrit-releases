@@ -3,6 +3,29 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Fri, 18 Dec 2026 22:56:56 -0600</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## nusmrit 1.0.1: Library Timeline ships on by default
+
+**Library Timeline is now visible to everyone.** The day-by-day way to browse Library, introduced in 0.7.0, has stayed behind an opt-in flag since then; this release turns it on. The small calendar toggle beside the pin toggle in Library's filter row is now there without any terminal command. Library still opens in Cards: Timeline only takes over when you choose it, and your Cards or Timeline choice is remembered across launches, exactly as before.
+
+Nothing about the Timeline itself changed in this release: strictly newest-first order, the day scrubber, large viewer and filmstrip in the centre panel, sticky day headers with counts in the side drawer, the same keys (Option+Left/Right between days, Home/End for newest/oldest), secrets never rendered, recordings never autoplaying, and the top and bottom strips keeping Cards.
+
+- If you previously switched the hidden flag off (`defaults write local.paste.nusmrit libraryTimelineEnabled -bool false`), it stays off: the toggle remains hidden until that setting is removed. An explicit off is still an explicit off.
+- The stored key keeps its name and behaviour: on for everyone who never set it, and reading your settings still writes nothing, so a downgrade finds the defaults exactly as it left them.
+
+**Not verified.** Before release the work was checked by 2,480 automated tests in the direct build and 2,168 in the App Store build with no compiler warnings, including tests that pin the new default (Timeline on, Cards layout, reading writes nothing) and that a stored false still hides the toggle while removing the key returns it to on, and source-text tests that pin where the toggle's visibility is decided. It was NOT verified by a live render of a fresh install: the toggle appearing on first launch is reasoned from the pinned default and the pinned visibility gate, not observed in a real window, and no real library was clicked through. The Timeline view itself is unchanged since 0.7.0 and was not re-reviewed live here; the frame-measurement note in the 0.7.0 release notes stands. VoiceOver, Full Keyboard Access and Reduce Motion were not checked on the toggle in its newly visible-by-default state.
+
+If the calendar toggle misbehaves, or Timeline shows something you did not choose it to, please report it.
+
+Everything else in nusmrit is unchanged.]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.0.1/nusmrit-1.0.1.dmg" length="15791501" type="application/octet-stream" sparkle:edSignature="uaIiOLoNLtSz0W+7hd42EDF+adhPK0PHz4Y75DlW1U0cUCHR4z6uWzvsOoDphoT68lrRWx36229OV9FZMtcRAQ=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Thu, 17 Dec 2026 01:43:28 -0600</pubDate>
             <sparkle:version>20</sparkle:version>
@@ -63,27 +86,6 @@ The shortcut pills that sat under the two discs are gone; the shortcuts are stil
 Everything else in nusmrit is unchanged.
 ]]></description>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.9.0/nusmrit-0.9.0.dmg" length="15775117" type="application/octet-stream" sparkle:edSignature="NpZX72FoSvooqSasv6kzPburpP0siootUaBQ6cNcsJvyDIR4XJBq4/6lSvErB9N2yXRt/prY4axsW7zBBa8yDw=="/>
-        </item>
-        <item>
-            <title>0.8.0</title>
-            <pubDate>Wed, 16 Dec 2026 22:37:27 -0600</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.8.0: a new mark and the first piece of a common control language
-
-**A new logo.** nusmrit's icon is now a rounded lowercase "n" with a fainter echo of itself offset behind it, a nod to history, on a light frosted-glass tile. It replaces the glowing glass infinity loop. The menu-bar icon and the empty-state glyph use the same mark as a template image, so macOS tints them for light and dark menu bars. The new artwork also replaces the app icon macOS shows for nusmrit.
-
-**Appearance setting (Settings, Appearance, Surfaces).** The Automatic / Light / Dark control is the first use of a new shared pick-one control. It looks like a segmented control with a sliding selection tile, supports the arrow keys, Home and End, and uses a native segmented picker as its accessibility representation. It writes the same setting as before, so nothing you have chosen changes. This is groundwork: the rest of the menus move to the same control in later releases, in stages.
-
-**Under the hood.** A shared colour palette with light, dark and Increase Contrast values, and a rule for when a choice becomes a rail or a popup. The text colours were checked against WCAG 4.5:1 contrast on the opaque panel in code, not by eye.
-
-No capability was removed or moved in this release.
-
-**Not verified.** The new icon has been rendered and looked at, but not tried in every context (Dock magnification, Launchpad, the DMG window, Notification Center). VoiceOver reading of the new Appearance control, Tab order with Full Keyboard Access on, and Increase Contrast and Reduce Motion on this control have not been tested live. The frosted panel tint used by later menu stages is provisional: its text contrast over an extreme wallpaper has not been measured, so this release does not use it yet. This release makes no accessibility claim beyond what is described above.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.8.0/nusmrit-0.8.0.dmg" length="15782285" type="application/octet-stream" sparkle:edSignature="ef9DTFyq0lO/n4Prrzix632XdmSim3GUH+eXYslIJNFEmkDgc2N76o+rFLuT1SICKXBtLfExTEe5CJpJ4aj2CA=="/>
         </item>
         <item>
             <title>0.6.0</title>
