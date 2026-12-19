@@ -3,6 +3,28 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Sat, 19 Dec 2026 01:04:55 -0600</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## nusmrit 1.0.2: shortcut resets ask first, and hover respects Reduce Motion
+
+**Both shortcut resets now confirm and say exactly what they reset.** In Settings > Shortcuts, "Reset Clipboard Shortcuts…" now asks "Reset clipboard shortcuts to their defaults?" and states that clipboard shortcuts, Quick Paste and Plain Text modifiers return to their defaults while capture shortcuts keep their current keys. The dialog used to say "Reset all shortcuts to their defaults?", which over-promised: that button only ever reset the clipboard family. "Reset Capture Shortcuts…" now asks first too: "Reset capture shortcuts to their defaults?" names the capture hot keys and says clipboard shortcuts keep their current keys. Before this release the capture reset fired immediately with no confirmation. Closing either dialog (the system Cancel button) resets nothing.
+
+**Hovering a tab pill respects Reduce Motion.** The pill tabs in the History header (TabButton) declared the Reduce Motion setting and ignored it: their hover fade ran at 0.15 s regardless. They now take their animation from the shared NusMotion contract: 0.100 s ease-out normally, and no animation at all when Reduce Motion is on.
+
+**Good to know.** The two reset scopes stay separate: the clipboard reset never touches capture keys and the capture reset never touches clipboard keys, Quick Paste or Plain Text. Nothing else about capture or clipboard shortcuts changed. The launcher's offscreen interaction tests (recording start/stop forwarding and closing the panel with a pending capture) are now part of the test suite.
+
+**Not verified.** Before release the work was checked by 2,483 automated tests in the direct build and 2,171 in the App Store build with no compiler warnings (2,480 / 2,168 before this release), including source-text tests that pin the new dialog titles, messages and destructive buttons, a test that pins where TabButton's animation comes from, and the NusMotion tests that pin the reduced animation as nil. The two confirmation dialogs were NOT verified by a live render or a click-through: their titles, messages and destructive buttons are verified from the source text and a compiling app, not from a window that was opened. VoiceOver, Full Keyboard Access and Escape-to-cancel on those dialogs were not exercised. Reduce Motion on the tab hover was verified by the NusMotion contract tests, not observed live in a window. No real library was opened.
+
+If a reset asks a question you did not expect, or a hover still animates with Reduce Motion on, please report it.
+
+Everything else in nusmrit is unchanged.]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.0.2/nusmrit-1.0.2.dmg" length="15790989" type="application/octet-stream" sparkle:edSignature="GaEUTj8XEnTbQJbXVgq+kk1Fa9LBauG+lE16+8+FYEBLpijEySF9+agYk2h0ayuQn8dSRCQ1y9sULKpzfbR0Cg=="/>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Fri, 18 Dec 2026 22:56:56 -0600</pubDate>
             <sparkle:version>21</sparkle:version>
@@ -57,35 +79,6 @@ If a setting seems to have moved to somewhere surprising, or a shortcut or permi
 Everything else in nusmrit is unchanged.
 ]]></description>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.0.0/nusmrit-1.0.0.dmg" length="15792013" type="application/octet-stream" sparkle:edSignature="blE/01WpXa2GD6+3ck3uX7LfjFlZZF8pFRJAoQbBpCjZPgOibZ20Dv1PinX6D2qRf85BgYDiTvEiujXHD/RcAg=="/>
-        </item>
-        <item>
-            <title>0.9.0</title>
-            <pubDate>Thu, 17 Dec 2026 00:36:19 -0600</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 0.9.0: the new Launcher
-
-**One launcher, one layout.** The menu-bar launcher no longer switches between a compact and a tall version. The two discs stay: Capture on the left, Library on the right. Under them the rows are always there, and the panel grows and shrinks to fit them instead of jumping between two sizes.
-
-- **Header.** The new "n" mark and name on the left, one Settings gear on the right. The gear replaces the "..." button and the Preferences link.
-- **Mode.** One popup. It replaces both the mode chip at the top and the row of five mode buttons.
-- **Capture options.** One row that opens in place: Delay, Copy to Clipboard, Show Cursor, and Preview in Editor (area captures only). While it is closed, the row shows only what differs from the defaults, for example "5 s delay, No clipboard".
-- **Record Screen.** One row-wide action, shown only when recording can start, as before. While recording it shows the elapsed time and stops the recording.
-- **Presets.** One menu: run a preset, save the current settings to a slot, rename, clear. Each entry names its slot ("Slot 1", "Slot 2"), so two presets with the same name can no longer be mixed up. Rename opens a field under the row, ready to type.
-- **History.** A new row with the item count. It always opens History and brings it to the front; it never closes it.
-- **Open Editor.** Shown only when the Library holds a capture, with the Reopen Last shortcut on the row.
-
-The shortcut pills that sat under the two discs are gone; the shortcuts are still read out by VoiceOver and shown in tooltips. No capture, recording, preset or History capability was removed. Capture behaviour is unchanged: the same settings and the same actions sit behind the new rows.
-
-**Keyboard.** Left and Right move between the discs. Up and Down move through the gear, the discs and the rows. The Mode popup, the Delay control and the switches are standard controls, reached with Tab when Full Keyboard Access is on.
-
-**Not verified.** Ahead of release, the new launcher was checked by automated tests (row layout, focus order, preset identity, routing, accessibility wording), by a live test of the real panel resizing and staying anchored under the menu-bar icon on synthetic data, and by an independent code review. It was NOT exercised live by hand or by an automated clicker: running and renaming presets, Escape and click-away while renaming, keyboard focus with Full Keyboard Access on, VoiceOver reading of the rows, History opening in each library mode and in the App Store build, and a real capture and a real recording started from the new rows. Increase Contrast, Reduce Motion and Reduce Transparency have not been checked by eye on the launcher. Please report anything that behaves oddly.
-
-Everything else in nusmrit is unchanged.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v0.9.0/nusmrit-0.9.0.dmg" length="15775117" type="application/octet-stream" sparkle:edSignature="NpZX72FoSvooqSasv6kzPburpP0siootUaBQ6cNcsJvyDIR4XJBq4/6lSvErB9N2yXRt/prY4axsW7zBBa8yDw=="/>
         </item>
         <item>
             <title>0.6.0</title>
