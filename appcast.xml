@@ -3,6 +3,62 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>1.1.1</title>
+            <pubDate>Sun, 20 Dec 2026 22:00:03 -0600</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# nusmrit 1.1.1 (build 24) — beta
+
+UX payoff program close-out (UX-2 command catalogue, UX-3 inspector/banner/motion,
+UX-4 capture settings, UX-5 search polish, UX-6b live acceptance, UX-7 first-run
+and permissions). Final judgment for UX-6b: PASS WITH CONDITIONS.
+
+## What changed
+
+- Command catalogue: all panel, card, and status-menu commands route through
+  one catalogue with per-surface availability; item context menus rebuilt on it.
+- Inspector, status banner, and motion literals unified on NusUI tokens.
+- Capture settings exposed: cursor visibility and capture delay, persisted
+  across relaunch.
+- Search polish: match evidence on cards, chips for parsed filter tokens, and
+  a syntax hint.
+- First-run onboarding rebuilt on NusUI, with a Settings General
+  "Show Welcome Guide" row and a launcher missing-permission hand-off.
+- Snapshot host renders panels in forced light/dark with AppKit semantic
+  colours actually resolved; live acceptance frames captured for Settings,
+  Library, and NusUI surfaces.
+
+## Verified before shipping
+
+- Integrated gates: dev variant 2,627 tests and App Store variant 2,315 tests,
+  both green.
+- D7 isolated-home run (synthetic items only, throwaway bundle): privacy
+  (secret cards masked, secrets hidden from search, encrypted store, secret
+  absent from the accessibility tree), destructive scope (Clean, Delete
+  Permanently, Erase all confirmed), command dispatch (⌘L toggles exactly
+  once per press), and preference integrity (capture settings survive
+  relaunch).
+
+## Not verified (beta)
+
+The following were not exercised before this beta and may break:
+
+- VoiceOver pass over the launcher, Library, and Settings surfaces.
+- Full Keyboard Access pass.
+- Reduce Motion, Increase Contrast, and Reduce Transparency behaviour.
+- Keyboard regressions, including focus restoration after panel dismissal.
+- The 4.2 scripted usability pass.
+- SettingsCatalog + search (4.3) — held pending a decision; not in this build.
+
+If any of these break, report it and it gets a fix strike before the stable
+promotion. This beta is not a stable release.
+]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.1.1/nusmrit-1.1.1.dmg" length="15830413" type="application/octet-stream" sparkle:edSignature="SOJh/n2dXXHeHRW/C02XAhFArAMHqijEWxtPEe7trSWv5eWrbjYFh8UFubBjtECX71vfMquU0zGKSN+TcdaOAQ=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Sat, 19 Dec 2026 01:55:56 -0600</pubDate>
             <sparkle:version>23</sparkle:version>
