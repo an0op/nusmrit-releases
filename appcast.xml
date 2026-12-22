@@ -3,6 +3,51 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Tue, 22 Dec 2026 11:28:36 -0600</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# nusmrit 1.2.0 (build 25) — beta
+
+Sahaja phases I to III: reliability foundations, panel craftsmanship and a faster keyboard path.
+
+## What changed
+
+- Actions palette: ⌘K opens a searchable list of the commands for the selected card, built from the same rows as the card's context menu. Return runs the highlighted action once, Escape closes only the palette, and a Settings row shows the ⌘, shortcut. It is offered for one item at a time and not on the Secrets tab.
+- Intelligent Paste: the palette's Paste as rows appear only when the transform would change the text, produce something non-empty, and the text is under 64 KiB. The card context menu is unchanged.
+- Space preview: Space previews the selected card; Escape closes the preview first.
+- Native drag: History cards can be dragged out as files, images or text. Several selected text cards are combined with the paste separator. Secrets and Library media are never dragged.
+- Display recovery: a visible panel is moved back onto usable screen area after a display or Dock change, without taking focus or reordering windows.
+- Key handling: Escape and Return follow an explicit priority order, so the highest-priority open item (share, preview, multi-selection, palette) is dismissed first.
+- Wrong-destination paste: if the frontmost app changes between choosing an item and posting the paste, the item is copied and not pasted. The App Store variant stays copy-only.
+- Recovery: a history file that cannot be read is preserved as `history.corrupt-*.json` and is not overwritten.
+- Developer tooling: a Recall benchmark runner (`scripts/sahaja-recall.sh`) with a 100k-item characterisation.
+
+## Verified before shipping
+
+- Gates at the release commit: dev variant and App Store variant, both green.
+- Live run on an isolated build with synthetic history and real key and mouse events: ⌘K focus and filtering, Escape closing only the palette, Return pasting once into TextEdit, keyboard-only Note editing from the palette, Space preview and Escape, and the panel hiding when another app takes focus. The first run found that the palette did not receive typing; that was fixed and re-verified before this build.
+
+## Not verified (beta)
+
+The following were not exercised live and may break:
+
+- Dragging several files out of the panel onto another app (macOS 26 multi-item drag).
+- Display and Dock changes on a real panel.
+- VoiceOver, Full Keyboard Access, Reduce Motion, Increase Contrast and Reduce Transparency.
+- A real app switch during paste (wrong-destination protection is covered by tests, not a live race).
+- Arrow-key highlight movement and held-Return in the palette.
+- Paste as for JSON and table text in the palette; the palette offers only the transforms nusmrit already had.
+- Recall at 100k items: latency is characterised, not optimised.
+
+If any of these break, report it. This beta is not a stable release.
+]]></description>
+            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.2.0/nusmrit-1.2.0.dmg" length="15971725" type="application/octet-stream" sparkle:edSignature="Cvszo21d00iItmIdr7F97lmweQ+r2r6fL0hkHpn+dTWuL07PpLEKe560zhm2rgT0B3+Erx0z0ntVR9uHpa0fBg=="/>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Sun, 20 Dec 2026 22:00:03 -0600</pubDate>
             <sparkle:channel>beta</sparkle:channel>
