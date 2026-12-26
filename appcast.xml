@@ -1,12 +1,16 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>nusmrit</title>
+        <title>Pidi</title>
         <item>
             <title>1.4.0</title>
             <pubDate>Fri, 25 Dec 2026 20:20:40 -0600</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>34</sparkle:version>
+            <link>https://github.com/an0op/pidi-releases/releases/tag/v1.4.0</link>
+            <sparkle:informationalUpdate>
+                <sparkle:belowVersion>33</sparkle:belowVersion>
+            </sparkle:informationalUpdate>
             <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
@@ -53,136 +57,6 @@
 - `pidi://` links from Shortcuts or a browser.
 ]]></description>
             <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.4.0/Pidi-1.4.0.dmg" length="15761293" type="application/octet-stream" sparkle:edSignature="rsQT279KVgntHY9f0fZrgZlQerFolYipwiQX3MigRnVvmgaM7y8/rgI7fWkLV9KoQb4qyq5KTCivk2/l9BgsDg=="/>
-        </item>
-        <item>
-            <title>1.3.0</title>
-            <pubDate>Tue, 22 Dec 2026 16:48:27 -0600</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>28</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# nusmrit 1.3.0 (build 28) — beta
-
-## What changed
-
-- Record disc: a third launcher disc beside Capture and Library. It picks what to record with the same hover highlight as Auto capture: click a window or panel, drag an area, or press F for the whole screen. "Record Screen" in the menu and its shortcut use the same picker.
-- Video options: Microphone, System Audio, Camera, Click Effects and Show Cursor, remembered between launches. System Audio records sound from every app (macOS offers no narrower scope), is off by default, and cannot be combined with the microphone. The App Store build offers only Show Cursor.
-- Fixed: release builds were signed without the camera and microphone entitlements, so the hardened runtime would have blocked both. macOS still asks before either is used.
-- Auto capture responds faster: the panel lookup stops at the first match and the highlight settles sooner.
-
-## Verified before shipping
-
-- Gates at the release commit: dev and App Store variants green.
-- A real 3-second capture through the recording code on one Mac: System Audio on produced an audio track with sound, off produced no audio track.
-- The signed app carries the camera and microphone entitlements.
-
-## Not verified (beta)
-
-- A recording made from the installed app, including microphone, camera and click effects.
-- Audio and video sync over long recordings; external displays; sleep; permission revocation.
-- A recorded window is a fixed rectangle: moving or resizing it during recording is not followed.
-- Everything listed as not verified in 1.2.0.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.3.0/nusmrit-1.3.0.dmg" length="16020877" type="application/octet-stream" sparkle:edSignature="3Z/5HaiMne4PbGTmvCAU7bK2XvcWNdmIf9pmbVhe/giawYdCJGnQCR6JPAGEdziU4z5UUVFIryBepUrwFr+BCA=="/>
-        </item>
-        <item>
-            <title>1.2.2</title>
-            <pubDate>Tue, 22 Dec 2026 13:21:25 -0600</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# nusmrit 1.2.2 (build 27) — beta
-
-## What changed
-
-- Auto capture feels smoother: the highlight glides between panels and windows with a damped spring and fades in and out instead of jumping or vanishing. It no longer flashes to the whole window and back while the pointer moves inside a window, and Accessibility lookups run one at a time with the newest pointer position first, so fast movement does not lag. Reduce Motion makes it instant.
-
-## Verified before shipping
-
-- Gates at the release commit: dev and App Store variants green.
-- Tried live on a real screen by the owner before release.
-
-## Not verified (beta)
-
-- Panel granularity and lookup speed in Electron and web-heavy apps.
-- Everything listed as not verified in 1.2.0.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.2.2/nusmrit-1.2.2.dmg" length="15986061" type="application/octet-stream" sparkle:edSignature="GwWd+zkqOOIYmMgTEL7jAn62ut5OJwZjpOHltPFdBaMAQ6CxmZRDjcaji661etagcbRh2LfC1glf7vT52yHSBQ=="/>
-        </item>
-        <item>
-            <title>1.1.0</title>
-            <pubDate>Sat, 19 Dec 2026 01:55:56 -0600</pubDate>
-            <sparkle:version>23</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 1.1.0: History and Library share one toolbar, and the last two motion literals follow Reduce Motion
-
-**One toolbar for both modes.** History and Library now build the mode selector and the search field from one shared band: the same height, spacing and insets on both sides of the History | Library switch. Toggling modes no longer nudges the selector or the search field, and the row below sits at the same distance in both modes. Compact side drawers use a shared vertical column for the selector and the search field the same way.
-
-**Reduce Motion reaches the last two hover and scroll literals.** The filter chip's clear "×" button now takes its hover fade from the shared NusMotion contract (0.100 s ease-out normally, none under Reduce Motion), as the tab pills did in 1.0.2. The Timeline scrubber's scroll to the focused day also comes from that contract: 200 ms ease-out normally, immediate under Reduce Motion.
-
-**Destructive actions stand apart in context menus.** In the Library card menu, "Move to Bin" sits below a divider, separated from Pin, Tags and Open in Editor; in the History menu, "Delete Permanently" sits below a divider, separated from the organize actions. Labels, roles and ordering are otherwise unchanged.
-
-**Adjust inspector spacing pilot.** The Adjust popover (Brightness, Contrast, Saturation, Exposure, Auto Enhance) now uses the inspector spacing values from the design contract: 12 pt inset, 20 pt between sections, 8 pt between slider rows. Undo behaviour is unchanged: one checkpoint per slider drag, plus one each for Auto Enhance, Reset and an Effect change. The Backdrop and Border popovers deliberately keep their old spacing until this pilot is approved.
-
-**Good to know.** Nothing else changed: no new setting, no storage key, no permission, no new surface. Library Timeline, the unified-library experiment and everything from 1.0.x are unchanged.
-
-**Not verified.** Before release the work was checked by 2,489 automated tests in the direct build and 2,177 in the App Store build with no compiler warnings (2,483 / 2,171 before this release), including new source-text tests that pin the shared toolbar band, that HistoryView and the panel shell carry no content animation, the two NusMotion adoptions, the menu dividers and the inspector spacing values, plus the existing NusMotion tests that pin the reduced animation as nil. The opt-in Library live review passed (8 tests) and its still frames (centre and side drawers, light and dark, several themes) were reviewed by eye and OCR of the header labels. It was NOT verified by live motion: no screen recording and no Reduce Motion toggle session was run, so smoothness and reduced-motion behaviour are verified by the contract tests and source pins, not observed. VoiceOver and Full Keyboard Access were not exercised on the changed controls. The Adjust popover was not opened in a real editor window: its spacing values and its four undo checkpoints are verified from source, not from a rendered popover.
-
-If a mode switch still shifts the toolbar, or a hover still animates with Reduce Motion on, please report it.
-
-Everything else in nusmrit is unchanged.
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.1.0/nusmrit-1.1.0.dmg" length="15792013" type="application/octet-stream" sparkle:edSignature="4hFUH+GKvZWvY8052GwrIdyHp2r0rKs8xBdL6yvobjAbOV1HqqBHS6D6UmDp5LrfEUnL57l+MybdnIHeMRcfBA=="/>
-        </item>
-        <item>
-            <title>1.0.2</title>
-            <pubDate>Sat, 19 Dec 2026 01:04:55 -0600</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 1.0.2: shortcut resets ask first, and hover respects Reduce Motion
-
-**Both shortcut resets now confirm and say exactly what they reset.** In Settings > Shortcuts, "Reset Clipboard Shortcuts…" now asks "Reset clipboard shortcuts to their defaults?" and states that clipboard shortcuts, Quick Paste and Plain Text modifiers return to their defaults while capture shortcuts keep their current keys. The dialog used to say "Reset all shortcuts to their defaults?", which over-promised: that button only ever reset the clipboard family. "Reset Capture Shortcuts…" now asks first too: "Reset capture shortcuts to their defaults?" names the capture hot keys and says clipboard shortcuts keep their current keys. Before this release the capture reset fired immediately with no confirmation. Closing either dialog (the system Cancel button) resets nothing.
-
-**Hovering a tab pill respects Reduce Motion.** The pill tabs in the History header (TabButton) declared the Reduce Motion setting and ignored it: their hover fade ran at 0.15 s regardless. They now take their animation from the shared NusMotion contract: 0.100 s ease-out normally, and no animation at all when Reduce Motion is on.
-
-**Good to know.** The two reset scopes stay separate: the clipboard reset never touches capture keys and the capture reset never touches clipboard keys, Quick Paste or Plain Text. Nothing else about capture or clipboard shortcuts changed. The launcher's offscreen interaction tests (recording start/stop forwarding and closing the panel with a pending capture) are now part of the test suite.
-
-**Not verified.** Before release the work was checked by 2,483 automated tests in the direct build and 2,171 in the App Store build with no compiler warnings (2,480 / 2,168 before this release), including source-text tests that pin the new dialog titles, messages and destructive buttons, a test that pins where TabButton's animation comes from, and the NusMotion tests that pin the reduced animation as nil. The two confirmation dialogs were NOT verified by a live render or a click-through: their titles, messages and destructive buttons are verified from the source text and a compiling app, not from a window that was opened. VoiceOver, Full Keyboard Access and Escape-to-cancel on those dialogs were not exercised. Reduce Motion on the tab hover was verified by the NusMotion contract tests, not observed live in a window. No real library was opened.
-
-If a reset asks a question you did not expect, or a hover still animates with Reduce Motion on, please report it.
-
-Everything else in nusmrit is unchanged.]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.0.2/nusmrit-1.0.2.dmg" length="15790989" type="application/octet-stream" sparkle:edSignature="GaEUTj8XEnTbQJbXVgq+kk1Fa9LBauG+lE16+8+FYEBLpijEySF9+agYk2h0ayuQn8dSRCQ1y9sULKpzfbR0Cg=="/>
-        </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Fri, 18 Dec 2026 22:56:56 -0600</pubDate>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## nusmrit 1.0.1: Library Timeline ships on by default
-
-**Library Timeline is now visible to everyone.** The day-by-day way to browse Library, introduced in 0.7.0, has stayed behind an opt-in flag since then; this release turns it on. The small calendar toggle beside the pin toggle in Library's filter row is now there without any terminal command. Library still opens in Cards: Timeline only takes over when you choose it, and your Cards or Timeline choice is remembered across launches, exactly as before.
-
-Nothing about the Timeline itself changed in this release: strictly newest-first order, the day scrubber, large viewer and filmstrip in the centre panel, sticky day headers with counts in the side drawer, the same keys (Option+Left/Right between days, Home/End for newest/oldest), secrets never rendered, recordings never autoplaying, and the top and bottom strips keeping Cards.
-
-- If you previously switched the hidden flag off (`defaults write local.paste.nusmrit libraryTimelineEnabled -bool false`), it stays off: the toggle remains hidden until that setting is removed. An explicit off is still an explicit off.
-- The stored key keeps its name and behaviour: on for everyone who never set it, and reading your settings still writes nothing, so a downgrade finds the defaults exactly as it left them.
-
-**Not verified.** Before release the work was checked by 2,480 automated tests in the direct build and 2,168 in the App Store build with no compiler warnings, including tests that pin the new default (Timeline on, Cards layout, reading writes nothing) and that a stored false still hides the toggle while removing the key returns it to on, and source-text tests that pin where the toggle's visibility is decided. It was NOT verified by a live render of a fresh install: the toggle appearing on first launch is reasoned from the pinned default and the pinned visibility gate, not observed in a real window, and no real library was clicked through. The Timeline view itself is unchanged since 0.7.0 and was not re-reviewed live here; the frame-measurement note in the 0.7.0 release notes stands. VoiceOver, Full Keyboard Access and Reduce Motion were not checked on the toggle in its newly visible-by-default state.
-
-If the calendar toggle misbehaves, or Timeline shows something you did not choose it to, please report it.
-
-Everything else in nusmrit is unchanged.]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.0.1/nusmrit-1.0.1.dmg" length="15791501" type="application/octet-stream" sparkle:edSignature="uaIiOLoNLtSz0W+7hd42EDF+adhPK0PHz4Y75DlW1U0cUCHR4z6uWzvsOoDphoT68lrRWx36229OV9FZMtcRAQ=="/>
         </item>
     </channel>
 </rss>
