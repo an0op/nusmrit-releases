@@ -3,6 +3,33 @@
     <channel>
         <title>Pidi</title>
         <item>
+            <title>1.6.3</title>
+            <pubDate>Sat, 26 Dec 2026 01:53:09 -0600</pubDate>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>1.6.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pidi 1.6.3
+
+## Recall-Style Timeline with Sankey Flow
+
+- Redesigned the Library **Timeline** with a Windows Recall-inspired layout: a draggable day slider connected by live **Sankey flow ribbons** to the apps you captured from, flowing straight into the captured items and preview viewer.
+- Captures now attribute to the **actual source app** (e.g. Figma, Antigravity, Chrome) using capture-info metadata instead of grouping screenshots under `"Pidi Capture"`. Older captures without metadata show as `"Unknown App"`.
+- Enabled Timeline across **all five panel alignments**: full 4-column Sankey flow in **Center**, a compact horizontal Sankey strip in **Top** and **Bottom**, and a stacked vertical Day → Apps → Captures layout in **Left** and **Right**.
+- Click any app node to filter captures to that app, hover to trace its flow, or drag along the left rail of the day slider to scrub across days.
+
+## Liquid Glass, Borders & Polish
+
+- Fixed the top-edge drawer blend by rendering `BlendedSurface` as a single continuous closed path with a 20 pt curve flare, explicit clipping, and a smooth top-edge ease-out fade gradient—eliminating the frosted side strips.
+- Eliminated the 1px black rectangular system border on **Center** mode, **Scrolling Capture HUD**, **Preview Floating Panel**, and **Pin Window** by switching to `.borderless` panels with continuous hosting-layer corner clipping and refreshed shadows.
+- Disabled redundant AppKit panel shadows on macOS 26+ Liquid Glass surfaces (**Countdown Overlay**, **Capture Actions**, **Splash**, and **Recording Bar** when using Clear Liquid Glass).
+- Unified continuous corner curves across cards, drawers, overlays, popovers, and inline editor badges.
+- Fixed the stretched `•••` header overflow menu and added compact sizing to Library filter menu buttons.
+- **Check for Updates…** now brings Pidi to the front so Sparkle's dialog never opens behind other windows.
+]]></description>
+            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.6.3/Pidi-1.6.3.dmg" length="16052621" type="application/octet-stream" sparkle:edSignature="cywcRRY0drbdQRp5memD5Ft1jqbMLtI/WV6De/HKuUSIUoR70m0te7+xSU+gZb+51ZbNCDn+t35ueonax2RuCQ=="/>
+        </item>
+        <item>
             <title>1.6.2</title>
             <pubDate>Fri, 25 Dec 2026 23:38:56 -0600</pubDate>
             <sparkle:version>40</sparkle:version>
@@ -37,32 +64,6 @@
 - **Select Pidi's Launcher & popup menus in Window Capture:** `listEligibleWindows` and `captureWindow` now include Pidi's own `.popUpMenu`-layer windows (`Launcher` and context menus) alongside normal windows, while still excluding fullscreen selector overlays.
 ]]></description>
             <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.6.1/Pidi-1.6.1.dmg" length="15906701" type="application/octet-stream" sparkle:edSignature="LsX3LZRA3K2YvSXHjs4n7OySyRbCPhl2t87tsmSxLjI+HeXoOsiFjMBb+F3oEU+opRsSYkXTV7e4oZnHHLMODA=="/>
-        </item>
-        <item>
-            <title>1.6.0</title>
-            <pubDate>Fri, 25 Dec 2026 22:40:58 -0600</pubDate>
-            <sparkle:version>38</sparkle:version>
-            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Pidi 1.6.0
-
-## Spotlight-Style Liquid Glass (Clear)
-
-- Updated **Liquid Glass (Clear)** to match macOS 26 Spotlight's smoked translucent glass look: pure native `.glassEffect(.regular.tint(black 38%))` refraction with a crisp specular rim and forced dark-appearance white typography — no milky white slab in Light Mode, no washed-out text in Dark Mode, and no black outer border.
-
-## Capture Pidi Windows & Right-Click Menus
-
-- Area, display snapshot, and window captures now exclude only Pidi's active fullscreen selector/HUD overlays (`windowLayer >= screenSaver`) instead of the entire Pidi process — so you can capture Pidi's Launcher, History drawer, Settings, Editor, and right-click menus directly with Pidi.
-
-## Recording & UX Enhancements
-
-- **Persistent menu-bar recording indicator:** Live elapsed timer (`● 00:42` / `II 00:42`) next to the menu-bar icon while recording or paused.
-- **Camera corner & device picker:** Choose any corner (Top Left / Top Right / Bottom Left / Bottom Right) and preferred camera device right from the Ready toolbar.
-- **Per-app cleanup app picker:** Added **Pick App…** menu listing running regular apps in Privacy › Retention.
-- **Foundations:** Added resolution-aware overlay scaling (`RecordingOverlayScale`), pure clamped `VideoTrimRange`, custom-order `VideoClipCombiner.combine(orderedItems:)`, and `PresentationPreset.preset(atSlot:customPresets:)`.
-]]></description>
-            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.6.0/Pidi-1.6.0.dmg" length="15908237" type="application/octet-stream" sparkle:edSignature="1GjsgOtGjQHE5lV/LCTeZ4nPZY/1tQMDMw4mWEWSApQcpE05Zg9tRLSSefSmstXEm4mXoTOW0t3wfTcS4yUrAw=="/>
         </item>
         <item>
             <title>1.4.0</title>
