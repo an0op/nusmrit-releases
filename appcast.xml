@@ -3,6 +3,22 @@
     <channel>
         <title>Pidi</title>
         <item>
+            <title>1.6.2</title>
+            <pubDate>Fri, 25 Dec 2026 23:38:56 -0600</pubDate>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pidi 1.6.2
+
+## Fix: Capture Anything on Screen with Hotkeys (Like macOS ⌘⇧4)
+
+- Capture hotkeys no longer close Pidi's **Launcher** before freezing the screen snapshot, so pressing your capture hotkey while the Launcher (or any Pidi window or right-click menu) is open captures exactly what is on screen at that instant.
+- Once the snapshot is frozen, the selector overlay takes focus and dismisses the Launcher cleanly out of your way while you select your area.
+]]></description>
+            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.6.2/Pidi-1.6.2.dmg" length="15914381" type="application/octet-stream" sparkle:edSignature="UTT0gr+iUVA6YwciH/McTiEgZObhKf37ZGUoEZ4HUfJdKsBe+16j1xsdEIxthohmhPzHjp/2QMegivpV3sczAw=="/>
+        </item>
+        <item>
             <title>1.6.1</title>
             <pubDate>Fri, 25 Dec 2026 23:00:14 -0600</pubDate>
             <sparkle:version>39</sparkle:version>
@@ -47,23 +63,6 @@
 - **Foundations:** Added resolution-aware overlay scaling (`RecordingOverlayScale`), pure clamped `VideoTrimRange`, custom-order `VideoClipCombiner.combine(orderedItems:)`, and `PresentationPreset.preset(atSlot:customPresets:)`.
 ]]></description>
             <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.6.0/Pidi-1.6.0.dmg" length="15908237" type="application/octet-stream" sparkle:edSignature="1GjsgOtGjQHE5lV/LCTeZ4nPZY/1tQMDMw4mWEWSApQcpE05Zg9tRLSSefSmstXEm4mXoTOW0t3wfTcS4yUrAw=="/>
-        </item>
-        <item>
-            <title>1.5.2</title>
-            <pubDate>Fri, 25 Dec 2026 22:13:37 -0600</pubDate>
-            <sparkle:version>37</sparkle:version>
-            <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Pidi 1.5.2
-
-## Liquid Glass (Clear) Readability Fix
-
-- Added an adaptive frosted contrast scrim (`black 58%` in Dark Mode, `white 68%` in Light Mode) plus subtle continuous-corner specular rim highlights to **Liquid Glass (Clear)** across the Launcher, History drawer, cards, and recording capsule.
-- Text and icons now stay crisp and readable even when hovering over pure white windows in Dark Mode or pure black windows in Light Mode, without bringing back the dark outer border.
-- Added a subtle vibrancy blur behind the Launcher in Clear mode so background window text no longer competes with Launcher controls.
-]]></description>
-            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.5.2/Pidi-1.5.2.dmg" length="15891853" type="application/octet-stream" sparkle:edSignature="AtDAu8YNlo1M0k9/M3ib+bX2Ikq2Ty53xAZ46LKCaNdNPKqPnx7i0aN2Lw9/OQQ3towpRvglmt0mcVc3vQOIDA=="/>
         </item>
         <item>
             <title>1.4.0</title>
