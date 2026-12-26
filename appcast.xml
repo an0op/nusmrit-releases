@@ -3,6 +3,58 @@
     <channel>
         <title>nusmrit</title>
         <item>
+            <title>1.4.0</title>
+            <pubDate>Fri, 25 Dec 2026 20:20:40 -0600</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pidi 1.4.0 (beta)
+
+## Pidi
+
+- The app is now called **Pidi**, with a new elephant icon and menu-bar glyph and a new colour system. Recording stays red.
+- It installs as `Pidi.app`, with a new identifier (`com.an2llc.pidi`). Install it by hand; earlier builds do not update to it.
+- Nothing is migrated from earlier builds: Pidi starts from its own data folder, Keychain items and settings. Earlier builds are withdrawn.
+- macOS asks for Accessibility, Screen Recording, Camera and Microphone access, and may ask to use your Keychain items: choose **Always Allow**.
+- Editable capture projects end in `.pidiproj`.
+
+## Automation links
+
+- Automation links now use `pidi://`. **Older link schemes no longer work**: update any shortcuts or scripts that use them.
+
+## Recording
+
+- While you set up a recording, everything outside the recording area is frosted so the area stands out. Choose the focus blur strength: Off, Light, Medium or Strong.
+
+## Video preview and camera
+
+- The video preview no longer crashes.
+- Preview and recording share one camera, and it is switched off when you quit.
+- The circular camera inset no longer shows a square shadow.
+
+## Icons
+
+- Toolbar, menu, library and settings icons are replaced with Apple's SF Symbols.
+- Some pictures are now a single symbol (window background choices, empty library).
+
+## Also fixed
+
+- An empty Bin sealed with an earlier key no longer locks the history.
+- Prominent buttons are readable in dark mode, and the window-picker highlight shows on light and dark windows.
+
+## Not verified (beta)
+
+- This packaged, notarized build has not been installed or launched by hand. Development builds of the same code were used on one Apple silicon Mac.
+- The App Store variant is covered by tests only.
+- Recording with several displays, long recordings, and permission changes during a recording.
+- A crash during a recording can lose that recording.
+- `pidi://` links from Shortcuts or a browser.
+]]></description>
+            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.4.0/Pidi-1.4.0.dmg" length="15761293" type="application/octet-stream" sparkle:edSignature="rsQT279KVgntHY9f0fZrgZlQerFolYipwiQX3MigRnVvmgaM7y8/rgI7fWkLV9KoQb4qyq5KTCivk2/l9BgsDg=="/>
+        </item>
+        <item>
             <title>1.3.0</title>
             <pubDate>Tue, 22 Dec 2026 16:48:27 -0600</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -59,32 +111,6 @@
 - Everything listed as not verified in 1.2.0.
 ]]></description>
             <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.2.2/nusmrit-1.2.2.dmg" length="15986061" type="application/octet-stream" sparkle:edSignature="GwWd+zkqOOIYmMgTEL7jAn62ut5OJwZjpOHltPFdBaMAQ6CxmZRDjcaji661etagcbRh2LfC1glf7vT52yHSBQ=="/>
-        </item>
-        <item>
-            <title>1.2.1</title>
-            <pubDate>Tue, 22 Dec 2026 12:04:05 -0600</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# nusmrit 1.2.1 (build 26) — beta
-
-## What changed
-
-- Auto capture now highlights the panel under the pointer, not just the whole window: sidebars, content panes, toolbars, lists and web views. The highlight follows the pointer between apps, and clicking captures exactly the highlighted rectangle. It uses Accessibility permission; without it, or when an app does not answer, Auto falls back to whole-window highlighting as before.
-
-## Verified before shipping
-
-- Gates at the release commit: dev and App Store variants green.
-- Tried live on a real screen: the highlight follows the pointer and captures panels.
-
-## Not verified (beta)
-
-- Panel granularity in Electron and web-heavy apps, and apps slow to answer Accessibility queries.
-- Everything listed as not verified in 1.2.0 (multi-file drag, display and Dock recovery, VoiceOver and other accessibility settings, a real app-switch paste race, palette arrow keys and held Return).
-]]></description>
-            <enclosure url="https://github.com/an0op/nusmrit-releases/releases/download/v1.2.1/nusmrit-1.2.1.dmg" length="15985037" type="application/octet-stream" sparkle:edSignature="2rxewu6CyPzmf35dRY8ZTDHEk8dCplvu7k9rYxqqkWGibQX9xDr/mvUUkttBpmnpNqR0coBJzZULAc+R8hO1Cg=="/>
         </item>
         <item>
             <title>1.1.0</title>
