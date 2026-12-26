@@ -3,6 +3,23 @@
     <channel>
         <title>Pidi</title>
         <item>
+            <title>1.5.2</title>
+            <pubDate>Fri, 25 Dec 2026 22:13:37 -0600</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pidi 1.5.2
+
+## Liquid Glass (Clear) Readability Fix
+
+- Added an adaptive frosted contrast scrim (`black 58%` in Dark Mode, `white 68%` in Light Mode) plus subtle continuous-corner specular rim highlights to **Liquid Glass (Clear)** across the Launcher, History drawer, cards, and recording capsule.
+- Text and icons now stay crisp and readable even when hovering over pure white windows in Dark Mode or pure black windows in Light Mode, without bringing back the dark outer border.
+- Added a subtle vibrancy blur behind the Launcher in Clear mode so background window text no longer competes with Launcher controls.
+]]></description>
+            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.5.2/Pidi-1.5.2.dmg" length="15891853" type="application/octet-stream" sparkle:edSignature="AtDAu8YNlo1M0k9/M3ib+bX2Ikq2Ty53xAZ46LKCaNdNPKqPnx7i0aN2Lw9/OQQ3towpRvglmt0mcVc3vQOIDA=="/>
+        </item>
+        <item>
             <title>1.5.1</title>
             <pubDate>Fri, 25 Dec 2026 21:58:25 -0600</pubDate>
             <sparkle:version>36</sparkle:version>
