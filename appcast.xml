@@ -3,6 +3,34 @@
     <channel>
         <title>Pidi</title>
         <item>
+            <title>1.5.1</title>
+            <pubDate>Fri, 25 Dec 2026 21:58:25 -0600</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pidi 1.5.1
+
+## Launcher & True Liquid Glass
+
+- **Fixed black border on the Launcher:** Replaced the nested `NSGlassEffectView` panel background with native SwiftUI continuous-corner `.glassEffect(...)`, clipped the hosting view to the continuous rounded corner mask, and disabled AppKit's redundant borderless-panel shadow on macOS 26+ so no dark rectangular border appears around the rounded corners.
+- **Liquid Glass (Clear):** Upgraded the clear glass theme (`CardTheme.iosGlass`, now titled **Liquid Glass (Clear)**) to use true refractive `.glassEffect(.clear, ...)` across the Launcher, History drawer, cards, and recording capsule — with no murky tint washes.
+
+## New UI & Runtime Integration
+
+- **Per-app cleanup rules:** Manage per-app retention rules (`15 minutes` through `Forever`) under **Privacy › Retention**. Rules are now evaluated by `ClipboardHistory.applyRetention` and `retentionRemovalCount`, while favorites and pinned items are always kept.
+- **Dynamic snippet expansion:** Open any text item containing `{{date}}`, `{{time}}`, `{{datetime}}`, `{{uuid}}`, or `{{clipboard}}` in Preview and click **Paste Expanded** to paste with placeholders expanded without altering stored history.
+- **Sensitive text on capture:** Choose **Off**, **Warn before copying or saving**, or **Auto-redact automatically** under **Capture › Advanced**. When set to auto-redact, still captures are scanned on-device and concealed before saving, copying, or publishing to the Library.
+- **Summarize & Ask:** Use **Summarize & Ask…** from the History overflow menu to summarize visible items or ask questions on-device (requires Apple Intelligence on macOS 26 or newer).
+- **Step walkthrough export:** Added **Export Walkthrough…** to the step-capture menu to save captured steps as self-contained HTML (printable to PDF) or Markdown (`exposureEnabled` remains gated pending signed-device verification).
+
+## Verification
+
+- `swift build` with zero warnings and full `dev` + `appstore` test suites passing.
+]]></description>
+            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.5.1/Pidi-1.5.1.dmg" length="15882637" type="application/octet-stream" sparkle:edSignature="D71JxKM7jAIbedA6mn9neQidOWIoVPrG2LmDqZh5iYl9rG97RNSv81HwPDsA0JnSOOtFfJKseMy5RYX8vchIBg=="/>
+        </item>
+        <item>
             <title>1.5.0</title>
             <pubDate>Fri, 25 Dec 2026 21:24:49 -0600</pubDate>
             <sparkle:version>35</sparkle:version>
