@@ -3,6 +3,32 @@
     <channel>
         <title>Pidi</title>
         <item>
+            <title>1.6.0</title>
+            <pubDate>Fri, 25 Dec 2026 22:40:58 -0600</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pidi 1.6.0
+
+## Spotlight-Style Liquid Glass (Clear)
+
+- Updated **Liquid Glass (Clear)** to match macOS 26 Spotlight's smoked translucent glass look: pure native `.glassEffect(.regular.tint(black 38%))` refraction with a crisp specular rim and forced dark-appearance white typography — no milky white slab in Light Mode, no washed-out text in Dark Mode, and no black outer border.
+
+## Capture Pidi Windows & Right-Click Menus
+
+- Area, display snapshot, and window captures now exclude only Pidi's active fullscreen selector/HUD overlays (`windowLayer >= screenSaver`) instead of the entire Pidi process — so you can capture Pidi's Launcher, History drawer, Settings, Editor, and right-click menus directly with Pidi.
+
+## Recording & UX Enhancements
+
+- **Persistent menu-bar recording indicator:** Live elapsed timer (`● 00:42` / `II 00:42`) next to the menu-bar icon while recording or paused.
+- **Camera corner & device picker:** Choose any corner (Top Left / Top Right / Bottom Left / Bottom Right) and preferred camera device right from the Ready toolbar.
+- **Per-app cleanup app picker:** Added **Pick App…** menu listing running regular apps in Privacy › Retention.
+- **Foundations:** Added resolution-aware overlay scaling (`RecordingOverlayScale`), pure clamped `VideoTrimRange`, custom-order `VideoClipCombiner.combine(orderedItems:)`, and `PresentationPreset.preset(atSlot:customPresets:)`.
+]]></description>
+            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.6.0/Pidi-1.6.0.dmg" length="15908237" type="application/octet-stream" sparkle:edSignature="1GjsgOtGjQHE5lV/LCTeZ4nPZY/1tQMDMw4mWEWSApQcpE05Zg9tRLSSefSmstXEm4mXoTOW0t3wfTcS4yUrAw=="/>
+        </item>
+        <item>
             <title>1.5.2</title>
             <pubDate>Fri, 25 Dec 2026 22:13:37 -0600</pubDate>
             <sparkle:version>37</sparkle:version>
@@ -46,40 +72,6 @@
 - `swift build` with zero warnings and full `dev` + `appstore` test suites passing.
 ]]></description>
             <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.5.1/Pidi-1.5.1.dmg" length="15882637" type="application/octet-stream" sparkle:edSignature="D71JxKM7jAIbedA6mn9neQidOWIoVPrG2LmDqZh5iYl9rG97RNSv81HwPDsA0JnSOOtFfJKseMy5RYX8vchIBg=="/>
-        </item>
-        <item>
-            <title>1.5.0</title>
-            <pubDate>Fri, 25 Dec 2026 21:24:49 -0600</pubDate>
-            <sparkle:version>35</sparkle:version>
-            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Pidi 1.5.0
-
-## Recording
-
-- **Crash resilience:** Recordings now write fragmented MP4 files every 5 seconds, so a crash or force-quit mid-recording leaves a playable video up to the last flushed fragment instead of losing the whole recording.
-- **Button contrast:** The Record and Stop buttons now use Pidi's deeper brand red (`#D8140A` dark / `#CC1208` light) with explicit white text for stronger contrast.
-- **Multi-monitor outline and focus blur:** When a selected area or window spans multiple displays, the dashed outline and frosted focus blur now render on every intersecting screen, with the dimension label and countdown shown once on the primary display. Resizing works across the union of screen frames.
-
-## Appearance & Polish
-
-- **New theme — Lagoon:** A signature dark teal theme (`#0C2224` base, `#5CC9B4` seafoam accent, `#0F5F5C` button fill) is now available in Appearance settings.
-- **Updated palette & wording:** Replaced the legacy annotation red with standard sRGB crimson (`#E63835`) and clarified the copy-only after-capture label to **Copy to Clipboard**.
-
-## Editor
-
-- **Reusable presentation styles:** Apply built-in styles (**Lagoon Frame**, **Clean Studio**, **Ink Card**) or save your own custom backdrop, border, adjustment, and effect presets right from the Backdrop popover.
-
-## Foundations for upcoming UI
-
-- Core, tested modules added for opt-in sensitive-text auto-redaction (`SensitiveTextAutoRedact`), step-capture Markdown/HTML walkthrough export (`StepWalkthroughExporter`), dynamic clipboard snippet templates (`SnippetTemplateEngine`), on-device Recall digest & Q&A (`RecallDigestService`), and per-app retention rules (`RetentionRules`). Dedicated settings and menu controls will follow in a future update.
-
-## Not verified
-
-- Packaged build checked by automated smoke test and CI (dev + App Store test suites). Manual multi-display recording and crash-recovery checks on physical hardware are recommended.
-]]></description>
-            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.5.0/Pidi-1.5.0.dmg" length="15796109" type="application/octet-stream" sparkle:edSignature="7xx4YQBP6BY+sbdBYxjRxHQN3z7bVqNv4WCR6fv/4qWVel0h0EsKfKwhFvxTSEJ7P4i4Abp6Ydo8a8N7gswkBg=="/>
         </item>
         <item>
             <title>1.4.0</title>
